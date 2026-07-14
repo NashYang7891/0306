@@ -21,6 +21,9 @@ urlpatterns = (
     # 计数器接口
     url(r'^^api/count(/)?$', views.counter),
 
+    # 视频解析接口
+    url(r'^^api/parse-video(/)?$', views.parse_video),
+
     # 获取主页
     url(r'(/)?$', views.index),
 )

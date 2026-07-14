@@ -1,0 +1,2 @@
+[permissions]
+allow = ["Bash(cd /c/Users/17724/Documents/Projects/YT-DLP && git clone https://github.com/WeixinCloud/wxcloudrun-django.git . 2>&1)", "Bash(cd /c/Users/17724/Documents/Projects/YT-DLP && git clone https://github.com/WeixinCloud/wxcloudrun-django.git temp-clone 2>&1)"]
